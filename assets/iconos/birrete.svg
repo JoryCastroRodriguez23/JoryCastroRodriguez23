@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <style>
+    .a { transform-box: fill-box; transform-origin: center; }
+    @keyframes balanceo { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+  </style>
+  <g class="a" style="animation: balanceo 3s ease-in-out infinite">
+    <path d="M14,5 L26,11 L14,17 L2,11 Z" fill="#49304F"/>
+    <path d="M7,14 V19 C7,22 21,22 21,19 V14 L14,17.5 Z" fill="#C5A3DF"/>
+    <path d="M24,12 V18" stroke="#E5A5B9" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="24" cy="19.5" r="1.8" fill="#E5A5B9"/>
+  </g>
+</svg>

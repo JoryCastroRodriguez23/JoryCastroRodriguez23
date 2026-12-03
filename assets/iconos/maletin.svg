@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <style>
+    .a { transform-box: fill-box; transform-origin: center; }
+    @keyframes vaiven { 0%,100% { transform: rotate(0deg); } 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+  </style>
+  <g class="a" style="animation: vaiven 3.2s ease-in-out infinite">
+    <path d="M10,8 V6.5 C10,5 11,4 12.5,4 H15.5 C17,4 18,5 18,6.5 V8" fill="none" stroke="#49304F" stroke-width="1.8"/>
+    <rect x="3" y="8" width="22" height="15" rx="3.5" fill="#A5B47B"/>
+    <rect x="3" y="12.5" width="22" height="2.2" fill="#8E9C66"/>
+    <rect x="12" y="11.5" width="4" height="4.5" rx="1" fill="#F5DFCA"/>
+  </g>
+</svg>

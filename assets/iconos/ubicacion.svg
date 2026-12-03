@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <style>
+    .a { transform-box: fill-box; transform-origin: center; }
+    @keyframes rebote { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+  </style>
+  <ellipse cx="14" cy="25" rx="5" ry="1.5" fill="#C5A3DF" opacity=".5"/>
+  <g class="a" style="animation: rebote 2s ease-in-out infinite">
+    <path d="M14,3 C8.5,3 5,7 5,11.5 C5,17 14,24 14,24 C14,24 23,17 23,11.5 C23,7 19.5,3 14,3 Z" fill="#E5A5B9"/>
+    <circle cx="14" cy="11.5" r="3.6" fill="#FFFFFF"/>
+  </g>
+</svg>
