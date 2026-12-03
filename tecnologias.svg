@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
   <defs>
     <path id="star" d="M0,-10 C1,-2 2,-1 10,0 C2,1 1,2 0,10 C-1,2 -2,1 -10,0 C-2,-1 -1,-2 0,-10Z"/>
+    <clipPath id="pildora"><rect width="172" height="50" rx="25"/></clipPath>
+    <linearGradient id="brillo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
     <filter id="sombra" x="-10%" y="-20%" width="120%" height="160%">
       <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#E8A5C4" flood-opacity=".18"/>
     </filter>
@@ -8,70 +14,121 @@
   <style>
     .t { font: 600 17px 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif; letter-spacing: .3px; }
     .tw { transform-box: fill-box; transform-origin: center; animation: twinkle 2.6s ease-in-out infinite; }
-    .d1 { animation-delay: 0s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: 1s; } .d4 { animation-delay: 1.5s; } .d5 { animation-delay: 2s; }
+    .sh { animation: brillo 4.5s ease-in-out infinite; transform: translateX(-60px) skewX(-20deg); }
+    .sp { transform-box: fill-box; transform-origin: center; animation: chispa 4.5s ease-in-out infinite; transform: scale(0); opacity: 0; }
     @keyframes twinkle {
       0%, 100% { transform: scale(.6) rotate(0deg); opacity: .6; }
       50% { transform: scale(1.1) rotate(45deg); opacity: 1; }
     }
+    @keyframes brillo {
+      0% { transform: translateX(-60px) skewX(-20deg); }
+      22% { transform: translateX(192px) skewX(-20deg); }
+      100% { transform: translateX(192px) skewX(-20deg); }
+    }
+    @keyframes chispa {
+      0%, 14% { transform: scale(0) rotate(0deg); opacity: 0; }
+      22% { transform: scale(1.2) rotate(45deg); opacity: 1; }
+      32%, 100% { transform: scale(0) rotate(90deg); opacity: 0; }
+    }
   </style>
-  <g transform="translate(34,14)">
+  <g transform="translate(34,22)">
     <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:0.00s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d1" fill="#F4A6C6" transform="scale(.75)"/></g>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:0.0s" fill="#F4A6C6"/></g>
     <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">Java</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:0.00s" fill="#F4A6C6"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:0.25s" fill="#FFFFFF" stroke="#F4A6C6" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:0.50s" fill="#F4A6C6"/></g>
   </g>
-  <g transform="translate(224,14)">
+  <g transform="translate(224,22)">
     <rect width="172" height="50" rx="25" fill="#ECFBF7" stroke="#BDEDE2" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:0.45s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#8EDCCB" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d2" fill="#8EDCCB" transform="scale(.75)"/></g>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:0.5s" fill="#8EDCCB"/></g>
     <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">Python</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:0.40s" fill="#8EDCCB"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:0.65s" fill="#FFFFFF" stroke="#8EDCCB" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:0.90s" fill="#8EDCCB"/></g>
   </g>
-  <g transform="translate(414,14)">
+  <g transform="translate(414,22)">
     <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:0.90s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d3" fill="#F4A6C6" transform="scale(.75)"/></g>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:1.0s" fill="#F4A6C6"/></g>
     <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">Flutter</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:0.80s" fill="#F4A6C6"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:1.05s" fill="#FFFFFF" stroke="#F4A6C6" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:1.30s" fill="#F4A6C6"/></g>
   </g>
-  <g transform="translate(604,14)">
+  <g transform="translate(604,22)">
     <rect width="172" height="50" rx="25" fill="#ECFBF7" stroke="#BDEDE2" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:1.35s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#8EDCCB" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d4" fill="#8EDCCB" transform="scale(.75)"/></g>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:1.5s" fill="#8EDCCB"/></g>
     <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">Android</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:1.20s" fill="#8EDCCB"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:1.45s" fill="#FFFFFF" stroke="#8EDCCB" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:1.70s" fill="#8EDCCB"/></g>
   </g>
-  <g transform="translate(794,14)">
+  <g transform="translate(794,22)">
     <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:1.80s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d5" fill="#F4A6C6" transform="scale(.75)"/></g>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:2.0s" fill="#F4A6C6"/></g>
     <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">Spring Boot</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:1.60s" fill="#F4A6C6"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:1.85s" fill="#FFFFFF" stroke="#F4A6C6" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:2.10s" fill="#F4A6C6"/></g>
   </g>
-  <g transform="translate(34,84)">
-    <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
-    <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d1" fill="#F4A6C6" transform="scale(.75)"/></g>
-    <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">MySQL</text>
-  </g>
-  <g transform="translate(224,84)">
+  <g transform="translate(34,96)">
     <rect width="172" height="50" rx="25" fill="#ECFBF7" stroke="#BDEDE2" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:2.25s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#8EDCCB" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d2" fill="#8EDCCB" transform="scale(.75)"/></g>
-    <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">SQLite</text>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:0.0s" fill="#8EDCCB"/></g>
+    <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">MySQL</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:2.00s" fill="#8EDCCB"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:2.25s" fill="#FFFFFF" stroke="#8EDCCB" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:2.50s" fill="#8EDCCB"/></g>
   </g>
-  <g transform="translate(414,84)">
+  <g transform="translate(224,96)">
     <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:2.70s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d3" fill="#F4A6C6" transform="scale(.75)"/></g>
-    <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">Docker</text>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:0.5s" fill="#F4A6C6"/></g>
+    <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">SQLite</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:2.40s" fill="#F4A6C6"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:2.65s" fill="#FFFFFF" stroke="#F4A6C6" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:2.90s" fill="#F4A6C6"/></g>
   </g>
-  <g transform="translate(604,84)">
+  <g transform="translate(414,96)">
     <rect width="172" height="50" rx="25" fill="#ECFBF7" stroke="#BDEDE2" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:3.15s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#8EDCCB" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d4" fill="#8EDCCB" transform="scale(.75)"/></g>
-    <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">Git</text>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:1.0s" fill="#8EDCCB"/></g>
+    <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">Docker</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:2.80s" fill="#8EDCCB"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:3.05s" fill="#FFFFFF" stroke="#8EDCCB" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:3.30s" fill="#8EDCCB"/></g>
   </g>
-  <g transform="translate(794,84)">
+  <g transform="translate(604,96)">
     <rect width="172" height="50" rx="25" fill="#FFF0F6" stroke="#F9C9DD" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:3.60s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
     <circle cx="27" cy="25" r="14" fill="#F4A6C6" opacity=".35"/>
-    <g transform="translate(27,25)"><use href="#star" class="tw d5" fill="#F4A6C6" transform="scale(.75)"/></g>
-    <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">VS Code</text>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:1.5s" fill="#F4A6C6"/></g>
+    <text x="108" y="31" text-anchor="middle" class="t" fill="#B5648C">Git</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:3.20s" fill="#F4A6C6"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:3.45s" fill="#FFFFFF" stroke="#F4A6C6" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:3.70s" fill="#F4A6C6"/></g>
+  </g>
+  <g transform="translate(794,96)">
+    <rect width="172" height="50" rx="25" fill="#ECFBF7" stroke="#BDEDE2" stroke-width="1.5" filter="url(#sombra)"/>
+    <g clip-path="url(#pildora)"><rect class="sh" style="animation-delay:4.05s" x="0" y="-10" width="60" height="70" fill="url(#brillo)" transform-origin="0 0"/></g>
+    <circle cx="27" cy="25" r="14" fill="#8EDCCB" opacity=".35"/>
+    <g transform="translate(27,25) scale(.75)"><use href="#star" class="tw" style="animation-delay:2.0s" fill="#8EDCCB"/></g>
+    <text x="108" y="31" text-anchor="middle" class="t" fill="#3E9C8A">VS Code</text>
+    <g transform="translate(156,-3) scale(.85)"><use href="#star" class="sp" style="animation-delay:3.60s" fill="#8EDCCB"/></g>
+    <g transform="translate(177,20) scale(.7)"><use href="#star" class="sp" style="animation-delay:3.85s" fill="#FFFFFF" stroke="#8EDCCB" stroke-width="1"/></g>
+    <g transform="translate(14,53) scale(.65)"><use href="#star" class="sp" style="animation-delay:4.10s" fill="#8EDCCB"/></g>
   </g>
 </svg>
