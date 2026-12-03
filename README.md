@@ -28,16 +28,7 @@
 ## 🎀 Tecnologías
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-F48FB8?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-5FD3BC?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-F48FB8?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-5FD3BC?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-F48FB8?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-5FD3BC?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-F48FB8?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-5FD3BC?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F48FB8?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-5FD3BC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="./tecnologias.svg" width="100%" alt="Java, Python, Flutter, Android, Spring Boot, MySQL, SQLite, Docker, Git, VS Code"/>
 </p>
 
 <p align="center">
