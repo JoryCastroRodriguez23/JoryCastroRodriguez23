@@ -4,3 +4,4 @@ Cambios que he hecho en mi perfil de GitHub.
 
 - Encabezado animado en rosa pastel y aguamarina, con estrellitas, corazones y una estrella fugaz.
 - Texto animado que se escribe solo con lo que estudio y lo que me interesa.
+- Separadores con estrellitas que brillan entre los apartados.
