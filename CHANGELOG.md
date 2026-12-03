@@ -8,3 +8,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Pie de página con una ola animada y el mensaje «Gracias por visitar mi perfil».
 - Añadido el backend a mis intereses.
 - Botones de tecnologías en forma de píldora con colores pastel suaves.
+- Brillo que cruza los botones y brillitos que aparecen alrededor.
