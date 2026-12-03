@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40">
+  <defs>
+    <linearGradient id="linea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD6E8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F48FB8"/>
+      <stop offset="75%" stop-color="#5FD3BC"/>
+      <stop offset="100%" stop-color="#B8F2E6" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0,-10 C1,-2 2,-1 10,0 C2,1 1,2 0,10 C-1,2 -2,1 -10,0 C-2,-1 -1,-2 0,-10Z"/>
+  </defs>
+  <style>
+    .tw { transform-box: fill-box; transform-origin: center; animation: twinkle 2s ease-in-out infinite; }
+    .d1 { animation-delay: 0s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: 1s; } .d4 { animation-delay: 1.5s; }
+    .rosa { fill: #F48FB8; } .agua { fill: #5FD3BC; }
+    @keyframes twinkle {
+      0%, 100% { transform: scale(.5) rotate(0deg); opacity: .4; }
+      50% { transform: scale(1.1) rotate(45deg); opacity: 1; }
+    }
+  </style>
+  <line x1="60" y1="20" x2="940" y2="20" stroke="url(#linea)" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(300,20)"><use href="#star" class="tw d1 rosa" transform="scale(.7)"/></g>
+  <g transform="translate(400,20)"><use href="#star" class="tw d2 agua" transform="scale(.5)"/></g>
+  <g transform="translate(500,20)"><use href="#star" class="tw d3 rosa"/></g>
+  <g transform="translate(600,20)"><use href="#star" class="tw d4 agua" transform="scale(.5)"/></g>
+  <g transform="translate(700,20)"><use href="#star" class="tw d1 rosa" transform="scale(.7)"/></g>
+</svg>
