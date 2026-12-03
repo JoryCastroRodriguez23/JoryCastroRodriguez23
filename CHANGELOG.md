@@ -14,3 +14,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Nuevo estilo en rosa empolvado, lavanda, crema y verde oliva, con títulos en Bree Serif.
 - Iconos animados en «Sobre mí»: birrete, ubicación, código y maletín.
 - Teléfono flotante animado en «En qué estoy trabajando».
+- Vista previa en HTML y CSS (index.html y styles.css).
