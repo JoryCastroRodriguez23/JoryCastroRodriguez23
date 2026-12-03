@@ -10,3 +10,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Botones de tecnologías en forma de píldora con colores pastel suaves.
 - Brillo que cruza los botones y brillitos que aparecen alrededor.
 - Logos oficiales de cada tecnología dentro de los botones.
+- Letra Quicksand incrustada en el encabezado, los botones y el pie.
