@@ -6,3 +6,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Texto animado que se escribe solo con lo que estudio y lo que me interesa.
 - Separadores con estrellitas que brillan entre los apartados.
 - Pie de página con una ola animada y el mensaje «Gracias por visitar mi perfil».
+- Añadido el backend a mis intereses.
