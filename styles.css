@@ -1,0 +1,53 @@
+/* Paleta del perfil */
+:root {
+  --rosa: #E5A5B9;
+  --lavanda: #C5A3DF;
+  --crema: #F5DFCA;
+  --oliva: #A5B47B;
+  --ciruela: #49304F;
+  --blanco: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+/* Fondo cálido y suave, como un escritorio iluminado en rosa y lavanda */
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: 'Bree Serif', Georgia, serif;
+  color: var(--ciruela);
+  background: linear-gradient(135deg, #FDF4EB 0%, #FBEAF0 50%, #F3EAFA 100%);
+}
+
+/* Recuadro del README, con el ancho aproximado de GitHub */
+.readme {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+  background: var(--blanco);
+  border: 1px solid #EBDDE6;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(197, 163, 223, .15);
+}
+
+img { max-width: 100%; display: block; }
+.ancho { width: 100%; }
+.centro { margin: 8px auto; }
+
+.seccion { margin: 18px 0; }
+
+/* Lista de «Sobre mí» con iconos animados */
+.lista { list-style: none; margin: 8px 0 0; padding: 0; }
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.lista li img { width: 26px; height: 26px; flex-shrink: 0; }
+
+.texto { font-size: 17px; line-height: 1.6; margin: 8px 0 0; }
+
+b { color: #6B4673; }
