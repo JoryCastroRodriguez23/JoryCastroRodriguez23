@@ -11,3 +11,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Brillo que cruza los botones y brillitos que aparecen alrededor.
 - Logos oficiales de cada tecnología dentro de los botones.
 - Letra Quicksand incrustada en el encabezado, los botones y el pie.
+- Nuevo estilo en rosa empolvado, lavanda, crema y verde oliva, con títulos en Bree Serif.
