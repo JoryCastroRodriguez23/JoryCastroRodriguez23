@@ -7,3 +7,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Separadores con estrellitas que brillan entre los apartados.
 - Pie de página con una ola animada y el mensaje «Gracias por visitar mi perfil».
 - Añadido el backend a mis intereses.
+- Botones de tecnologías en forma de píldora con colores pastel suaves.
