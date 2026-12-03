@@ -40,13 +40,6 @@
   <img src="https://img.shields.io/badge/VS_Code-5FD3BC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
-## ✨ Mis estadísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JoryCastroRodriguez23&show_icons=true&hide_border=true&bg_color=FFF0F6&title_color=E86FA6&icon_color=3FBFA8&text_color=8A5A78&border_radius=18" alt="Estadísticas"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoryCastroRodriguez23&layout=compact&hide_border=true&bg_color=EAFBF7&title_color=3FBFA8&text_color=8A5A78&border_radius=18" alt="Lenguajes"/>
-</p>
-
 <p align="center">
   <img src="./footer.svg" width="100%"/>
 </p>
