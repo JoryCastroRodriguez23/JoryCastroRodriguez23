@@ -9,3 +9,4 @@ Cambios que he hecho en mi perfil de GitHub.
 - Añadido el backend a mis intereses.
 - Botones de tecnologías en forma de píldora con colores pastel suaves.
 - Brillo que cruza los botones y brillitos que aparecen alrededor.
+- Logos oficiales de cada tecnología dentro de los botones.
